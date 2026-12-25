@@ -4,17 +4,13 @@ The Realsee AI plugin includes 16 skills for Codex, Claude Code, and Antigravity
 
 Console and Editor share one connection to `https://mcp.realsee.ai/mcp`. Sign in once per host and use the same authorized team for both.
 
-## Install or update the optional CLI
+## Install the plugin
 
-Use Node.js 22.18 or later. The npm package includes executables for macOS, Windows, and Linux (glibc) on x64 and arm64.
+Paste this into Codex, Claude Code, or Antigravity.
 
-```sh
-npm install -g @realsee/realsee-ai-cli@beta
-realsee-ai --version
-realsee-ai doctor
-```
+> Use https://developer.realsee.ai/plugins.md to install Realsee AI in this app, help me sign in, and verify my team without changing any project data.
 
-Repeat the npm command to update. To install this exact release, use `@realsee/realsee-ai-cli@0.3.0`.
+Choose your team in the browser. Your assistant can verify the connection after you approve it. If your app can’t install plugins, [connect over MCP](https://developer.realsee.ai/mcp) instead.
 
 ## Browser sign-in
 
@@ -63,8 +59,20 @@ agy plugin list --json
 
 Repeat with the new archive to upgrade. Keep the previous archive for rollback. After any update, verify the connected team. Confirm the target, impact and cost before risky or billable actions. Use read-only tasks if your host cannot prompt before each write.
 
+## Install or update the optional CLI
+
+Pair the CLI with [Skills](https://developer.realsee.ai/skills) for repeatable terminal workflows. Use Node.js 22.18 or later. The npm package includes executables for macOS, Windows, and Linux (glibc) on x64 and arm64.
+
+```sh
+npm install -g @realsee/realsee-ai-cli@beta
+realsee-ai --version
+realsee-ai doctor
+```
+
+Repeat the npm command to update. To install this exact release, use `@realsee/realsee-ai-cli@0.3.0`.
+
 ## Guides and support
 
-[Plugin](https://developer.realsee.ai/ai/plugin) · [MCP](https://developer.realsee.ai/ai/mcp) · [CLI](https://developer.realsee.ai/ai/cli) · [Skills](https://developer.realsee.ai/ai/skills) · [Tutorials](https://developer.realsee.ai/ai/tutorials)
+[Plugin](https://developer.realsee.ai/plugins) · [MCP](https://developer.realsee.ai/mcp) · [CLI](https://developer.realsee.ai/cli) · [Skills](https://developer.realsee.ai/skills) · [Tutorials](https://developer.realsee.ai/docs/agents)
 
 Ask in [Discord #developer-help](https://discord.gg/JvxBZJkbNZ). Report [plugin issues](https://github.com/realsee-developer/realsee-ai/issues) or [skill issues](https://github.com/realsee-developer/skills/issues) with your host version and steps to reproduce. Remove private data. See [SECURITY.md](SECURITY.md) for private reports.

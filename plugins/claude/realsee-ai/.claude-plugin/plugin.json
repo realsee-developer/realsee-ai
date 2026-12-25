@@ -5,9 +5,9 @@
   "displayName": "Realsee AI",
   "author": {
     "name": "Realsee",
-    "url": "https://developer.realsee.ai/ai/plugin"
+    "url": "https://developer.realsee.ai/plugins"
   },
-  "homepage": "https://developer.realsee.ai/ai/plugin",
+  "homepage": "https://developer.realsee.ai/plugins",
   "repository": "https://github.com/realsee-developer/realsee-ai",
   "icon": "./assets/realsee-logo.png",
   "supportUrl": "https://github.com/realsee-developer/realsee-ai/issues",

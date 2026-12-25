@@ -12,9 +12,9 @@
   ],
   "author": {
     "name": "Realsee",
-    "url": "https://developer.realsee.ai/ai/plugin"
+    "url": "https://developer.realsee.ai/plugins"
   },
-  "homepage": "https://developer.realsee.ai/ai/plugin",
+  "homepage": "https://developer.realsee.ai/plugins",
   "keywords": [
     "realsee",
     "vr",

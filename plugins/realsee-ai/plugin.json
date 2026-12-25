@@ -5,7 +5,7 @@
   "description": "Manage projects and edit VR spaces with one Realsee connection.",
   "author": {
     "name": "Realsee",
-    "url": "https://developer.realsee.ai/ai/plugin"
+    "url": "https://developer.realsee.ai/plugins"
   },
   "extensions": {
     "com.openai": {
@@ -22,7 +22,7 @@
           "Traffic analytics",
           "VR editing"
         ],
-        "websiteURL": "https://developer.realsee.ai/ai/plugin",
+        "websiteURL": "https://developer.realsee.ai/plugins",
         "defaultPrompt": [
           "Find my recently active VR spaces.",
           "Show traffic trends for a space.",

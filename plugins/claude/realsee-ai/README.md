@@ -38,4 +38,4 @@ Review the target, impact, and cost before approving a change. Some operations u
 
 In Claude Code, open `/plugin`, select Marketplaces, choose **realsee**, and enable automatic updates. Start a new session or run `/reload-plugins` to load updates. To disconnect, use your host's MCP or connector settings.
 
-[Realsee Developer](https://developer.realsee.ai/ai/plugin) · [Support](https://github.com/realsee-developer/realsee-ai/issues) · [Privacy](https://www.realsee.ai/policies/privacy-policy) · [Terms](https://www.realsee.ai/policies/terms-of-service)
+[Realsee Developer](https://developer.realsee.ai/plugins) · [Support](https://github.com/realsee-developer/realsee-ai/issues) · [Privacy](https://www.realsee.ai/policies/privacy-policy) · [Terms](https://www.realsee.ai/policies/terms-of-service)

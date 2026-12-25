@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Realsee AI · Agent integration guide</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:0 6vw 60px;max-width:1120px;font:17px/1.6 system-ui,sans-serif;color:#15233b}nav,footer{padding:22px 0;display:flex;gap:22px;flex-wrap:wrap;align-items:center;border-bottom:1px solid #dde4ee;font-size:15px}nav strong{margin-right:auto}a{color:#3366FF;text-underline-offset:4px}h1{font-size:clamp(36px,6vw,62px);letter-spacing:-.045em;line-height:1.05;max-width:760px;margin:28px 0 16px}header{padding:48px 0 24px}header p,p,li{max-width:69ch}header p{font-size:20px;color:#435675}small{background:#edf4ff;color:#164998;padding:5px 12px;border-radius:6px}section{padding:16px 0 22px;border-top:1px solid #dde4ee}h2{font-size:25px;letter-spacing:-.02em}pre{padding:18px 22px;background:#11213a;color:#def0ff;border-radius:10px;overflow:auto;font-size:15px}code{font-size:.94em}article{min-width:0}main div{display:grid;grid-template-columns:1fr 1fr;gap:30px}footer{border-top:1px solid #dde4ee;border-bottom:0}@media(max-width:700px){main div{grid-template-columns:1fr;gap:0}nav{gap:12px}}
+</style>
+<nav><strong>Realsee AI</strong><a href="#connect">Connect</a><a href="#install">Optional CLI</a><a href="https://github.com/realsee-developer/realsee-ai/releases">Releases ↗</a></nav>
+<header><small>Integration guide &nbsp; / &nbsp; Public Beta</small>
+<h1>Connect to Realsee AI</h1>
+<p>Manage and edit spaces on realsee.ai from Codex, Claude Code, or Antigravity. No local Realsee installation is required.</p>
+<p>Public Beta only. Downloads and npm installation are pending release. Production sign-in and account lookup are pending verification.</p></header>
+<main>
+<section id="connect"><h2>01 &nbsp; Connect in your agent</h2>
+<p>Install the native plugin. Sign in once per host for management and editing. Sign-in requires a browser.</p>
+<p>Use <code>realsee-ai</code> (Antigravity key <code>mcp</code>) at <code>https://mcp.realsee.ai/mcp</code>.</p>
+<p>Choose the region and verify the team for your task. Each connection authorizes one team. If access is denied or you need to switch teams, stop and reauthorize through your host’s MCP settings. Verify the team again before continuing. Review each write before granting one-time approval.</p></section>
+<section id="install"><h2>02 &nbsp; Optional CLI installation</h2><div>
+<article><h3>Standalone</h3><p>After release, download the file for your OS and processor. Choose macOS (darwin), Linux (glibc) or Windows (win32), then arm64 or x64. Node.js is optional.</p>
+<p>Verify the SHA-256 against SHA256SUMS. Rename the file to <code>realsee-ai</code> or <code>realsee-ai.exe</code>. On Unix, make it executable. Add its folder to your PATH.</p></article>
+<article><h3>npm</h3><p>With Node.js 22.18 or later, install the CLI globally once the package is published.</p>
+<pre>npm install -g @realsee/realsee-ai-cli@beta</pre>
+<p>Check the installation before signing in to the CLI.</p><pre>realsee-ai doctor</pre></article></div><p>For terminal use, authorize separately and verify the team.</p><pre>realsee-ai login
+realsee-ai whoami</pre></section>
+
+<section><h2>03 &nbsp; Manage access and updates</h2>
+<p>Use each host’s connection controls to disconnect that plugin. Run <code>realsee-ai logout</code> to sign out of the CLI independently. Do not paste credentials into chat or configuration files.</p>
+<p>Signed standalone builds check for updates once a day on use. Use <code>realsee-ai update --check</code> to check manually or <code>REALSEE_AI_NO_UPDATE=1</code> to disable automatic checks. For npm, run <code>npm install -g @realsee/realsee-ai-cli@beta</code>. Restart the agent to use the new version.</p></section>
+</main>
+<footer><a href="https://developer.realsee.ai/">Realsee Developer</a><a href="https://github.com/realsee-developer/realsee-ai/issues">Technical questions</a>Include the version of each tool and your OS. Omit private data.</footer>
+</html>

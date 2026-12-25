@@ -1,0 +1,16 @@
+{
+  "name": "realsee-ai",
+  "version": "0.3.0",
+  "description": "Manage projects and edit VR spaces with one Realsee connection.",
+  "displayName": "Realsee AI",
+  "author": {
+    "name": "Realsee",
+    "url": "https://developer.realsee.ai/ai/plugin"
+  },
+  "homepage": "https://developer.realsee.ai/ai/plugin",
+  "repository": "https://github.com/realsee-developer/realsee-ai",
+  "icon": "./assets/realsee-logo.png",
+  "supportUrl": "https://github.com/realsee-developer/realsee-ai/issues",
+  "privacyPolicyUrl": "https://www.realsee.ai/policies/privacy-policy",
+  "termsOfServiceUrl": "https://www.realsee.ai/policies/terms-of-service"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "realsee-ai",
+  "displayName": "Realsee AI",
+  "version": "0.3.0",
+  "description": "Manage projects and edit VR spaces with one Realsee connection.",
+  "logo": "assets/realsee-logo.png",
+  "suggestedPrompts": [
+    "Which Realsee team am I connected to?",
+    "Find my recently updated VR spaces.",
+    "Show visits to a space over the past seven days."
+  ],
+  "author": {
+    "name": "Realsee",
+    "url": "https://developer.realsee.ai/ai/plugin"
+  },
+  "homepage": "https://developer.realsee.ai/ai/plugin",
+  "keywords": [
+    "realsee",
+    "vr",
+    "virtual-tours",
+    "analytics"
+  ]
+}

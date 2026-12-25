@@ -1,0 +1,11 @@
+{
+  "name": "realsee",
+  "plugins": [
+    {
+      "name": "realsee-ai",
+      "source": { "source": "local", "path": "./plugins/realsee-ai" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Business & Operations"
+    }
+  ]
+}

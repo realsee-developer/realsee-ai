@@ -1,0 +1,6 @@
+interface:
+  display_name: "MCP Connection"
+  short_description: "Verify one connection for Console and Editor"
+  icon_small: "./assets/realsee-icon.png"
+  icon_large: "./assets/realsee-icon.png"
+  brand_color: "#3366FF"

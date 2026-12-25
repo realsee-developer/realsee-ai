@@ -1,0 +1,33 @@
+name: Report a compatibility issue
+description: Tell us where setup or a connection fails
+title: "[compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: "This report is public. Remove tokens, sign-in links, private space codes and customer data. See SECURITY.md for private reporting."
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      options: [Plugin, MCP, CLI, Developer site]
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Product version, host and operating system
+      placeholder: "Use 'unknown' if you cannot check the version."
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Which step failed?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Include redacted steps, your operating system and what you saw.
+    validations:
+      required: true

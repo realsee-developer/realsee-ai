@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Realsee Skills
+    url: https://github.com/realsee-developer/skills/issues
+    about: Report issues with individual skills in the Skills repository.
+  - name: Ask the community
+    url: https://discord.gg/JvxBZJkbNZ
+    about: Ask setup questions in the developer-help channel. Keep private data out of chat.

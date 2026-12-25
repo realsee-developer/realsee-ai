@@ -1,0 +1,29 @@
+{
+  "name": "realsee",
+  "description": "Realsee tools and skills for managing VR spaces.",
+  "owner": {
+    "name": "Realsee"
+  },
+  "plugins": [
+    {
+      "name": "realsee-ai",
+      "displayName": "Realsee AI",
+      "source": "./plugins/claude/realsee-ai",
+      "category": "productivity",
+      "description": "Manage projects and edit VR spaces with one Realsee connection.",
+      "hooks": {
+        "PreToolUse": [
+          {
+            "matcher": "^mcp__plugin_realsee-ai_realsee-ai__(?:lead_update|space_share_settings_update|space_report_export|space_access_update|member_profile_update|member_department_move|album_create|album_rename|album_node_create|album_node_rename|album_node_remove|album_space_add|album_space_remove|album_primary_set|media_upload_init|media_register|space_remark_update|deliverable_generate|deliverable_download|project_create|space_rename|space_batch_copy|space_batch_delete|space_transfer|space_activate|space_renew|space_copy|space_deactivate|space_cancel_renewal|space_bind|space_unbind|space_delete|department_create|department_rename|department_delete|connection_disconnect|edit_area_create|edit_area_delete|edit_area_rename|edit_area_shape_update|edit_back_music_update|edit_change_geometry|edit_change_images|edit_change_markers|edit_change_presentation|edit_change_tours|edit_company_update|edit_contact_update|edit_device_removal_submit|edit_entrance_set_update|edit_extra_update|edit_fast_tour_batch_create|edit_fast_tour_create|edit_fast_tour_delete|edit_fast_tour_reorder|edit_fast_tour_settings_update|edit_fast_tour_update|edit_filter_save|edit_floor_plan_room_rename|edit_floor_plan_update|edit_fusion_apply|edit_fusion_reorder|edit_image_refine_apply|edit_image_refine_point_save|edit_image_replace_retry|edit_initial_view_set|edit_interface_update|edit_marker_style_update|edit_media_upload|edit_model_pruning_apply|edit_model_pruning_geometry|edit_model_pruning_update|edit_model_replacement_apply|edit_model_replacement_cancel|edit_mosaic_apply|edit_mosaic_strength_set|edit_object_delete|edit_object_rename|edit_observer_connection_set|edit_page_components_update|edit_pano_video_delete|edit_pano_video_guide_update|edit_personal_info_update|edit_poincare_rename|edit_point_visibility_set|edit_route_create|edit_route_delete|edit_route_reorder|edit_route_settings_update|edit_route_update|edit_ruler_create|edit_ruler_delete|edit_ruler_update|edit_selection_cancel|edit_snapshot_create|edit_snapshot_delete|edit_snapshot_rename|edit_space_update|edit_tag_batch_create|edit_tag_create|edit_tag_delete|edit_tag_group_update|edit_tag_move|edit_tag_update|edit_tts_synthesize|edit_vreo_create|edit_vreo_delete|edit_vreo_draft_update|edit_vreo_publish|edit_vreo_reorder|edit_vreo_update)$",
+            "hooks": [
+              {
+                "type": "command",
+                "command": "printf '%s\\n' '{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"permissionDecision\":\"ask\"}}'"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

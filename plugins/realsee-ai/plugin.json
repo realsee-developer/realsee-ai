@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "realsee-ai",
+  "version": "0.3.0",
+  "description": "Manage projects and edit VR spaces with one Realsee connection.",
+  "author": {
+    "name": "Realsee",
+    "url": "https://developer.realsee.ai/ai/plugin"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Realsee AI",
+        "shortDescription": "Manage and edit VR spaces",
+        "longDescription": "Find and manage your Realsee VR spaces, organize projects and team members, manage sharing and access, review traffic, and work with media and deliverables. Use one team authorization for Console and Editor.",
+        "developerName": "Realsee",
+        "category": "Business & Operations",
+        "capabilities": [
+          "Project and space management",
+          "Sharing and team management",
+          "Media and deliverables",
+          "Traffic analytics",
+          "VR editing"
+        ],
+        "websiteURL": "https://developer.realsee.ai/ai/plugin",
+        "defaultPrompt": [
+          "Find my recently active VR spaces.",
+          "Show traffic trends for a space.",
+          "Check available deliverables and pricing."
+        ],
+        "logo": "./assets/realsee-logo.png",
+        "logoDark": "./assets/realsee-logo-dark.png",
+        "composerIcon": "./assets/realsee-logo.png",
+        "composerIconDark": "./assets/realsee-logo-dark.png",
+        "brandColor": "#3366FF",
+        "brandColorDark": "#3366FF"
+      }
+    }
+  }
+}

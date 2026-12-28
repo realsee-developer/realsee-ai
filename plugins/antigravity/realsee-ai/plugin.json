@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "realsee-ai",
   "displayName": "Realsee AI",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Manage projects and edit VR spaces with one Realsee connection.",
   "logo": "assets/realsee-logo.png",
   "suggestedPrompts": [

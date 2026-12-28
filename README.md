@@ -1,4 +1,4 @@
-# Realsee AI Public Beta · 0.3.0
+# Realsee AI Public Beta · 0.3.1
 
 The Realsee AI plugin includes 16 skills for Codex, Claude Code, and Antigravity. Sign in once per app to use Console and Editor on realsee.ai.
 
@@ -35,12 +35,12 @@ Use one plugin per host. The plugin includes the skills. Remove any duplicate st
 
 ### Codex
 
-Add the marketplace from `realsee-developer/realsee-ai` with Git reference `v0.3.0`. Leave the sparse path blank. Install **Realsee AI** and choose **Connect**. To upgrade, select the new release tag, refresh the marketplace and update the plugin. Check the installed version before using it.
+Add the marketplace from `realsee-developer/realsee-ai` with Git reference `v0.3.1`. Leave the sparse path blank. Install **Realsee AI** and choose **Connect**. To upgrade, select the new release tag, refresh the marketplace and update the plugin. Check the installed version before using it.
 
 ### Claude Code
 
 ```sh
-claude plugin marketplace add 'realsee-developer/realsee-ai#v0.3.0'
+claude plugin marketplace add 'realsee-developer/realsee-ai#v0.3.1'
 claude plugin install realsee-ai@realsee
 claude plugin list --json
 ```
@@ -49,7 +49,7 @@ For a new tag, change the marketplace source to that tag, run `claude plugin mar
 
 ### Antigravity
 
-Download [the plugin ZIP](https://github.com/realsee-developer/realsee-ai/releases/download/v0.3.0/realsee-ai-plugin-0.3.0-antigravity.zip), verify it against SHA256SUMS and extract into a clean `realsee-ai` directory. Run these commands from its parent folder.
+Download [the plugin ZIP](https://github.com/realsee-developer/realsee-ai/releases/download/v0.3.1/realsee-ai-plugin-0.3.1-antigravity.zip), verify it against SHA256SUMS and extract into a clean `realsee-ai` directory. Run these commands from its parent folder.
 
 ```sh
 agy plugin validate --strict ./realsee-ai
@@ -69,7 +69,7 @@ realsee-ai --version
 realsee-ai doctor
 ```
 
-Repeat the npm command to update. To install this exact release, use `@realsee/realsee-ai-cli@0.3.0`.
+Repeat the npm command to update. To install this exact release, use `@realsee/realsee-ai-cli@0.3.1`.
 
 ## Guides and support
 

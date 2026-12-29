@@ -45,7 +45,7 @@ A different client may have a separate session. If the original host still shows
 
 ### Verify the team
 
-If you use both regions, specify the region first. Each connection authorizes one team. If access is denied or you need to switch teams, stop and reauthorize through your host’s MCP settings. Verify the team again before continuing. Approve each write only once for the exact team, target and change.
+If you use both regions, specify the region first. Each connection authorizes one team. If access is denied, check the same team in Console. Signing in again won’t grant permissions. To switch teams or renew an expired connection, reauthorize through your host’s MCP settings. Verify the team again before continuing. Approve each write only once for the exact team, target and change.
 
 If your role changes, restart the connection and check the team again. Sign out through the host to disconnect. Remote Agents sign-in remains unverified.
 

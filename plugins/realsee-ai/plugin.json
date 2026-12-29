@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "realsee-ai",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Manage projects and edit VR spaces with one Realsee connection.",
   "author": {
     "name": "Realsee",

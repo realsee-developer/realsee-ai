@@ -1,21 +1,22 @@
 {
   "service": "realsee-ai",
-  "release": "v0.3.1",
-  "buildVersion": "0.3.1+20261228.g010519ffbfaa",
+  "release": "v0.3.2",
+  "buildVersion": "0.3.2+20261229.g88ab06d6bf4b",
   "channel": "beta",
   "components": {
     "cli": {
       "name": "@realsee/realsee-ai-cli",
-      "version": "0.3.1"
+      "version": "0.3.2"
     },
     "plugin": {
-      "version": "0.3.1"
+      "version": "0.3.2"
     },
     "skills": {
-      "version": "0.3.1"
+      "version": "0.3.2"
     },
     "mcp": {
-      "version": "76a50ca8bb9359e0bf9d6a47aae8dcaadc0e7797",
+      "version": "0.3.2",
+      "commit": "938db3e7b1dd654d7761d0c432b6c40dff21a7d5",
       "status": "declared"
     }
   }
